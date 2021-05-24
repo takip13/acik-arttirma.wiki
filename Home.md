@@ -1,0 +1,1 @@
+Proje android studio'da geliştirilmiştir.SQL veri tabanı kullanılmıştır.USer modelinde parcelable sınıfı kullanılmıştır.
